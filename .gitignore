@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Database dumps / local generated files
+*.dump
+*.backup
+
+# Environment files
+.env
+.env.*
+
+# Office temporary files
+~$*.docx
+~$*.xlsx
